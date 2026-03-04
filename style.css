@@ -1,0 +1,51 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+    background-color: black;
+    color: aliceblue;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.head {
+    display: flex;
+    padding: 20px; 
+    justify-content: center;
+    font-size: 60px;
+}
+
+.container {
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 0 15px;
+  display: grid;
+  grid-template-columns: repeat(3, 350px);
+  gap: 30px;
+  justify-content: center;
+}
+
+.card {
+    width: 350px;
+    border: 2px solid white;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+img {
+    width: 100%;
+    height: 200px;
+    border-radius: 15px;
+}
+
+.age {
+    margin-top: 15px;
+}
+
+.description {
+    margin-top: 20px;
+}
+
